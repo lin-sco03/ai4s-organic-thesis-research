@@ -2,7 +2,7 @@
 
 一个面向有机肥、植物和土壤方向毕业论文的 Codex skill。它把宽泛选题转成可追溯的证据工作流，而不是直接生成看似完整却无法核对的综述。
 
-在线项目页：https://lin-sco03.github.io/organic-thesis-research/
+在线项目页：https://lin-sco03.github.io/ai4s-organic-thesis-research/
 
 ## 这个 skill 做什么
 
