@@ -1,0 +1,2 @@
+study_id,site_id,observation_id,crop,amendment_type,control_type,duration_year,outcome,unit,n_treatment,mean_treatment,sd_treatment,n_control,mean_control,sd_control,source_locator
+STUDY01,SITE01,OBS001,,,,,,,,,,,,,,

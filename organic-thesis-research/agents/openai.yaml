@@ -1,0 +1,5 @@
+interface:
+  display_name: "有机肥—植物—土壤论文研究助手"
+  short_description: "把有机肥与植物土壤文献转化为可追溯的综述、数据矩阵和论文论证链"
+  brand_color: "#2F6B45"
+  default_prompt: "Use $organic-thesis-research to turn my organic fertilizer, plant, and soil research question into a traceable thesis evidence plan."

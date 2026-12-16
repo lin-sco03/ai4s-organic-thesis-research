@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="面向有机肥、植物与土壤方向毕业论文的可追溯研究 skill，以及基于公开茶园数据的完整演示。">
+  <title>有机肥—植物—土壤论文研究助手</title>
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Codex Skill · Thesis Research Workflow</p>
+      <h1>把文献变成<br>能写进论文的证据链</h1>
+      <p class="lead">面向有机肥、植物与土壤方向的毕业论文。它从研究问题、检索筛选、证据台账和机制综合出发，只在数据允许时计算效应量；最后把证据映射到论文大纲、图表与答辩问题。</p>
+      <div class="badges">
+        <span class="badge">有机肥 × 植物 × 土壤</span>
+        <span class="badge">可追溯证据台账</span>
+        <span class="badge">lnRR 与描述性响应景观</span>
+        <span class="badge">Python 标准库离线运行</span>
+      </div>
+      <div class="actions">
+        <a class="button" href="https://github.com/lin-sco03/organic-thesis-research" id="repo-link">查看 GitHub 仓库</a>
+        <a class="button secondary" href="#demo">查看真实数据分析</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="section" id="why">
+      <div class="section-head">
+        <div class="section-no">01</div>
+        <div>
+          <h2>为什么需要这个 skill</h2>
+          <p>普通文献总结容易丢掉比较基准、施用年限、土层和观测非独立性，也容易把相关或方向计数写成因果结论。</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>问题要可证伪</h3>
+          <p>把“有机肥对土壤好不好”收窄为肥料类型、替代比例、作物、土壤条件和结果指标都清楚的比较问题。</p>
+        </article>
+        <article class="card">
+          <h3>来源要能定位</h3>
+          <p>每条证据保留 DOI/稳定 URL、研究类型、肥料与对照、比较基准、关键数字和页码/图表定位。</p>
+        </article>
+        <article class="card">
+          <h3>结论要与数据相称</h3>
+          <p>有均值、离散度和样本量才进入 lnRR 基线；只有预先计算的响应比时，只做描述性分布。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="workflow">
+      <div class="section-head">
+        <div class="section-no">02</div>
+        <div>
+          <h2>自建 skill 的工作流</h2>
+          <p>入口文件保持精简，详细证据编码和写作方法按需加载；脚本只做确定性校验、计算和可视化。</p>
+        </div>
+      </div>
+      <div class="flow">
+        <article class="step"><h3>研究简报</h3><p>论文层次、干预、对照、作物/土壤、结果、贡献与系统边界。</p></article>
+        <article class="step"><h3>检索与纳排</h3><p>组合肥料同义词与作物/土壤结果，记录检索日、检索式和排除理由。</p></article>
+        <article class="step"><h3>证据台账</h3><p>统一编码来源状态、试验类型、等氮/等碳基准、单位与原文定位。</p></article>
+        <article class="step"><h3>机制综合</h3><p>围绕养分同步供应、碳与结构、根际微生物、品质形成和风险权衡组织。</p></article>
+        <article class="step"><h3>定量准入</h3><p>先核查可比性、方差、研究内相关与统计单元，再决定描述或定量整合。</p></article>
+        <article class="step"><h3>论文与答辩</h3><p>生成主张—证据—机制—边界—缺口矩阵、章节、图表和追问清单。</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="demo">
+      <div class="section-head">
+        <div class="section-no">03</div>
+        <div>
+          <h2>真实数据演示：茶园有机肥</h2>
+          <p>数据来自 Qiao 等（2020）公开的 Zenodo 数据集，CC BY 4.0；工作簿包含预先计算的 ln(处理/对照)，但没有逐条观测的抽样方差。</p>
+        </div>
+      </div>
+      <div class="metrics">
+        <div class="metric"><strong>656</strong><span>响应观测</span></div>
+        <div class="metric"><strong>26</strong><span>文献标签（不等于独立试验数）</span></div>
+        <div class="metric"><strong>76.1%</strong><span>正响应观测占比</span></div>
+        <div class="metric"><strong>+9.8%</strong><span>中位响应比相对对照的变化</span></div>
+      </div>
+      <figure class="figure">
+        <img src="./assets/response_landscape.svg" alt="茶园有机肥响应景观图，展示不同结果指标在 IOF 与 FOF 两个类别下的中位数和四分位距">
+        <figcaption>图中点和棒分别为中位数与四分位距。结果来自公开数据，属于描述性汇总；未计算合并效应、标准误或置信区间。</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="results">
+      <div class="section-head">
+        <div class="section-no">04</div>
+        <div>
+          <h2>从结果到论文问题</h2>
+          <p>先比较结果域和指标，再决定论文章节能说什么；百分比只用于描述该批观测，不作为总体处理效应。</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>结果域</th><th>观测数</th><th>正响应比例</th><th>lnRR 中位数</th><th>中位响应比变化</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>土壤肥力</td><td>116</td><td>83.6%</td><td>0.216</td><td>+24.2%</td></tr>
+            <tr><td>产量</td><td>177</td><td>92.7%</td><td>0.142</td><td>+15.2%</td></tr>
+            <tr><td>品质</td><td>363</td><td>65.6%</td><td>0.046</td><td>+4.7%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>可直接支持的研究问题</h3>
+          <p>为什么产量与土壤肥力的大多数观测为正，而品质指标的方向更分散？在相同养分、替代比例和年限下，肥料类型与取样指标是否解释这种差异？</p>
+        </article>
+        <article class="card">
+          <h3>不能从这里直接下结论</h3>
+          <p>不能断言某类肥料显著更好，不能给出总体平均增产率，不能把 656 条观测视为 656 项独立研究，也不能推断产量与品质之间的因果机制。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="limits">
+      <div class="section-head">
+        <div class="section-no">05</div>
+        <div>
+          <h2>工作流最重要的产出：分析边界</h2>
+          <p>skill 在检测到抽样方差缺失后自动放弃不诚实的合并效应，并保留可以复现的描述性统计。</p>
+        </div>
+      </div>
+      <div class="callout">
+        <strong>正式定量综合前仍需：</strong>回到原始论文提取处理/对照均值、标准差或标准误、样本量、研究/试验点/年份 ID、肥料原料与腐熟度、施用量、替代比例、土层、采样期和比较基准；再处理研究内相关性，使用随机效应或多层模型，并检查异质性、敏感性、发表偏倚和小样本偏倚。
+      </div>
+      <div class="grid-3" style="margin-top:16px">
+        <article class="card"><h3>数据归属</h3><p>Qiao C., Xu B., Liu Y., Yan R. (2020), Zenodo v1，CC BY 4.0。原表 MD5：<code>f15ad645c8bda4da3d6fe28e0f2ca274</code>。</p></article>
+        <article class="card"><h3>数据处理</h3><p>保留原始 category、response index 与 ln_RR；只增加稳定 ID 和三组结果域标签，转换规则随仓库公开。</p></article>
+        <article class="card"><h3>复现入口</h3><p>演示报告、CSV、JSON、Markdown、SVG、Python 脚本和证据模板均包含在仓库中。</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="use">
+      <div class="section-head">
+        <div class="section-no">06</div>
+        <div>
+          <h2>下载与使用</h2>
+          <p>将仓库中内层 <code>organic-thesis-research</code> 目录复制到 Codex skills 目录，即可用 <code>$organic-thesis-research</code> 调用。</p>
+        </div>
+      </div>
+      <pre><code>Copy-Item -Recurse -Force `
+  .\organic-thesis-research `
+  "$env:USERPROFILE\.codex\skills\organic-thesis-research"
+
+使用 $organic-thesis-research，把我的有机肥—土壤—作物选题
+整理成一份可追溯的毕业论文证据计划。</code></pre>
+      <div class="actions">
+        <a class="button" href="https://github.com/lin-sco03/organic-thesis-research" id="repo-link-bottom">GitHub 仓库</a>
+        <a class="button secondary" href="https://doi.org/10.5281/zenodo.4019950">查看公开数据 DOI</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">有机肥—植物—土壤论文研究助手 · 代码 MIT · 演示数据 CC BY 4.0 · 生成日期 2026-12-16</div>
+  </footer>
+</body>
+</html>

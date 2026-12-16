@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1132" viewBox="0 0 1240 1132">
+<rect width="100%" height="100%" fill="#fbfaf4"/>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;fill:#23352b}.small{font-size:13px}.label{font-size:14px}.muted{fill:#68756e}</style>
+<text x="50" y="40" font-size="25" font-weight="700">有机肥对茶园产量、品质与土壤肥力的响应景观</text>
+<text x="50" y="68" font-size="14">中位数点、四分位距横线；按原始对数响应比描述汇总</text>
+<text x="50" y="91" font-size="13" fill="#9b3d2f" font-weight="700">描述性结果：缺少抽样方差与独立性信息，不计算合并效应量、标准误或置信区间</text>
+<circle cx="350" cy="118" r="6" fill="#2f6b45"/>
+<text class="small" x="362" y="123">FOF</text>
+<circle cx="480" cy="118" r="6" fill="#c65f2e"/>
+<text class="small" x="492" y="123">IOF</text>
+<rect x="42" y="150" width="1156" height="376" rx="12" fill="#ffffff" stroke="#dce3dd"/>
+<text x="58" y="177" font-size="17" font-weight="700">品质</text>
+<line x1="485.9" y1="189" x2="485.9" y2="502" stroke="#77837c" stroke-dasharray="4 4"/>
+<text class="label" x="334" y="215" text-anchor="end">Amino acids</text>
+<line x1="500.9" y1="206.5" x2="556.9" y2="206.5" stroke="#2f6b45" stroke-width="3" opacity="0.55"/>
+<circle cx="512.0" cy="206.5" r="5.5" fill="#2f6b45" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="497.8" y1="213.5" x2="521.6" y2="213.5" stroke="#c65f2e" stroke-width="3" opacity="0.55"/>
+<circle cx="508.5" cy="213.5" r="5.5" fill="#c65f2e" stroke="#ffffff" stroke-width="1.5"/>
+<text class="label" x="334" y="253" text-anchor="end">Polyphenols</text>
+<line x1="480.7" y1="244.5" x2="512.1" y2="244.5" stroke="#2f6b45" stroke-width="3" opacity="0.55"/>
+<circle cx="492.4" cy="244.5" r="5.5" fill="#2f6b45" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="471.3" y1="251.5" x2="492.4" y2="251.5" stroke="#c65f2e" stroke-width="3" opacity="0.55"/>
+<circle cx="484.6" cy="251.5" r="5.5" fill="#c65f2e" stroke="#ffffff" stroke-width="1.5"/>
+<text class="label" x="334" y="291" text-anchor="end">PP:AA</text>
+<line x1="398.3" y1="282.5" x2="466.9" y2="282.5" stroke="#2f6b45" stroke-width="3" opacity="0.55"/>
+<circle cx="454.1" cy="282.5" r="5.5" fill="#2f6b45" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="484.3" y1="289.5" x2="498.4" y2="289.5" stroke="#c65f2e" stroke-width="3" opacity="0.55"/>
+<circle cx="496.2" cy="289.5" r="5.5" fill="#c65f2e" stroke="#ffffff" stroke-width="1.5"/>
+<text class="label" x="334" y="329" text-anchor="end">Caffeine</text>
+<line x1="489.2" y1="320.5" x2="510.7" y2="320.5" stroke="#c65f2e" stroke-width="3" opacity="0.55"/>
+<circle cx="493.8" cy="320.5" r="5.5" fill="#c65f2e" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="496.3" y1="327.5" x2="554.2" y2="327.5" stroke="#2f6b45" stroke-width="3" opacity="0.55"/>
+<circle cx="537.4" cy="327.5" r="5.5" fill="#2f6b45" stroke="#ffffff" stroke-width="1.5"/>
+<text class="label" x="334" y="367" text-anchor="end">Water extracts</text>
+<line x1="483.4" y1="358.5" x2="502.2" y2="358.5" stroke="#c65f2e" stroke-width="3" opacity="0.55"/>
+<circle cx="490.4" cy="358.5" r="5.5" fill="#c65f2e" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="492.4" y1="365.5" x2="554.5" y2="365.5" stroke="#2f6b45" stroke-width="3" opacity="0.55"/>
+<circle cx="500.4" cy="365.5" r="5.5" fill="#2f6b45" stroke="#ffffff" stroke-width="1.5"/>
+<text class="label" x="334" y="405" text-anchor="end">Catechin</text>
+<line x1="453.1" y1="396.5" x2="484.9" y2="396.5" stroke="#c65f2e" stroke-width="3" opacity="0.55"/>
+<circle cx="481.3" cy="396.5" r="5.5" fill="#c65f2e" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="477.4" y1="403.5" x2="481.2" y2="403.5" stroke="#2f6b45" stroke-width="3" opacity="0.55"/>
+<circle cx="479.6" cy="403.5" r="5.5" fill="#2f6b45" stroke="#ffffff" stroke-width="1.5"/>
+<text class="label" x="334" y="443" text-anchor="end">Coarse fibers</text>
+<line x1="471.8" y1="438.0" x2="477.2" y2="438.0" stroke="#c65f2e" stroke-width="3" opacity="0.55"/>
+<circle cx="473.3" cy="438.0" r="5.5" fill="#c65f2e" stroke="#ffffff" stroke-width="1.5"/>
+<text class="label" x="334" y="481" text-anchor="end">Soluble sugars</text>
+<line x1="503.9" y1="476.0" x2="528.6" y2="476.0" stroke="#c65f2e" stroke-width="3" opacity="0.55"/>
+<circle cx="516.8" cy="476.0" r="5.5" fill="#c65f2e" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="42" y="540" width="1156" height="186" rx="12" fill="#ffffff" stroke="#dce3dd"/>
+<text x="58" y="567" font-size="17" font-weight="700">产量</text>
+<line x1="485.9" y1="579" x2="485.9" y2="702" stroke="#77837c" stroke-dasharray="4 4"/>
+<text class="label" x="334" y="605" text-anchor="end">Bud weight</text>
+<line x1="493.6" y1="596.5" x2="521.3" y2="596.5" stroke="#2f6b45" stroke-width="3" opacity="0.55"/>
+<circle cx="507.3" cy="596.5" r="5.5" fill="#2f6b45" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="493.3" y1="603.5" x2="516.5" y2="603.5" stroke="#c65f2e" stroke-width="3" opacity="0.55"/>
+<circle cx="503.0" cy="603.5" r="5.5" fill="#c65f2e" stroke="#ffffff" stroke-width="1.5"/>
+<text class="label" x="334" y="643" text-anchor="end">Bud number</text>
+<line x1="503.2" y1="634.5" x2="533.5" y2="634.5" stroke="#2f6b45" stroke-width="3" opacity="0.55"/>
+<circle cx="518.4" cy="634.5" r="5.5" fill="#2f6b45" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="494.1" y1="641.5" x2="510.5" y2="641.5" stroke="#c65f2e" stroke-width="3" opacity="0.55"/>
+<circle cx="503.2" cy="641.5" r="5.5" fill="#c65f2e" stroke="#ffffff" stroke-width="1.5"/>
+<text class="label" x="334" y="681" text-anchor="end">Shoot yield</text>
+<line x1="498.2" y1="672.5" x2="540.9" y2="672.5" stroke="#c65f2e" stroke-width="3" opacity="0.55"/>
+<circle cx="520.1" cy="672.5" r="5.5" fill="#c65f2e" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="521.9" y1="679.5" x2="571.9" y2="679.5" stroke="#2f6b45" stroke-width="3" opacity="0.55"/>
+<circle cx="541.8" cy="679.5" r="5.5" fill="#2f6b45" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="42" y="740" width="1156" height="300" rx="12" fill="#ffffff" stroke="#dce3dd"/>
+<text x="58" y="767" font-size="17" font-weight="700">土壤肥力</text>
+<line x1="485.9" y1="779" x2="485.9" y2="1016" stroke="#77837c" stroke-dasharray="4 4"/>
+<text class="label" x="334" y="805" text-anchor="end">SOM</text>
+<line x1="518.2" y1="796.5" x2="588.7" y2="796.5" stroke="#2f6b45" stroke-width="3" opacity="0.55"/>
+<circle cx="553.7" cy="796.5" r="5.5" fill="#2f6b45" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="517.5" y1="803.5" x2="589.2" y2="803.5" stroke="#c65f2e" stroke-width="3" opacity="0.55"/>
+<circle cx="548.8" cy="803.5" r="5.5" fill="#c65f2e" stroke="#ffffff" stroke-width="1.5"/>
+<text class="label" x="334" y="843" text-anchor="end">TN</text>
+<line x1="518.9" y1="834.5" x2="571.9" y2="834.5" stroke="#2f6b45" stroke-width="3" opacity="0.55"/>
+<circle cx="554.1" cy="834.5" r="5.5" fill="#2f6b45" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="499.6" y1="841.5" x2="545.6" y2="841.5" stroke="#c65f2e" stroke-width="3" opacity="0.55"/>
+<circle cx="521.6" cy="841.5" r="5.5" fill="#c65f2e" stroke="#ffffff" stroke-width="1.5"/>
+<text class="label" x="334" y="881" text-anchor="end">AN</text>
+<line x1="523.7" y1="872.5" x2="573.7" y2="872.5" stroke="#2f6b45" stroke-width="3" opacity="0.55"/>
+<circle cx="545.7" cy="872.5" r="5.5" fill="#2f6b45" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="501.9" y1="879.5" x2="565.4" y2="879.5" stroke="#c65f2e" stroke-width="3" opacity="0.55"/>
+<circle cx="523.4" cy="879.5" r="5.5" fill="#c65f2e" stroke="#ffffff" stroke-width="1.5"/>
+<text class="label" x="334" y="919" text-anchor="end">pH</text>
+<line x1="468.7" y1="910.5" x2="489.6" y2="910.5" stroke="#c65f2e" stroke-width="3" opacity="0.55"/>
+<circle cx="486.8" cy="910.5" r="5.5" fill="#c65f2e" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="473.4" y1="917.5" x2="485.9" y2="917.5" stroke="#2f6b45" stroke-width="3" opacity="0.55"/>
+<circle cx="482.8" cy="917.5" r="5.5" fill="#2f6b45" stroke="#ffffff" stroke-width="1.5"/>
+<text class="label" x="334" y="957" text-anchor="end">AK</text>
+<line x1="504.3" y1="948.5" x2="655.7" y2="948.5" stroke="#c65f2e" stroke-width="3" opacity="0.55"/>
+<circle cx="513.3" cy="948.5" r="5.5" fill="#c65f2e" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="523.0" y1="955.5" x2="547.3" y2="955.5" stroke="#2f6b45" stroke-width="3" opacity="0.55"/>
+<circle cx="536.4" cy="955.5" r="5.5" fill="#2f6b45" stroke="#ffffff" stroke-width="1.5"/>
+<text class="label" x="334" y="995" text-anchor="end">AP</text>
+<line x1="518.9" y1="986.5" x2="1001.7" y2="986.5" stroke="#c65f2e" stroke-width="3" opacity="0.55"/>
+<circle cx="578.7" cy="986.5" r="5.5" fill="#c65f2e" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="506.8" y1="993.5" x2="556.6" y2="993.5" stroke="#2f6b45" stroke-width="3" opacity="0.55"/>
+<circle cx="534.4" cy="993.5" r="5.5" fill="#2f6b45" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="350" y1="1064" x2="1050" y2="1064" stroke="#68756e"/>
+<line x1="350.0" y1="1064" x2="350.0" y2="1069" stroke="#68756e"/>
+<text class="small" x="350.0" y="1085" text-anchor="middle">-0.78</text>
+<line x1="490.0" y1="1064" x2="490.0" y2="1069" stroke="#68756e"/>
+<text class="small" x="490.0" y="1085" text-anchor="middle">0.02</text>
+<line x1="630.0" y1="1064" x2="630.0" y2="1069" stroke="#68756e"/>
+<text class="small" x="630.0" y="1085" text-anchor="middle">0.83</text>
+<line x1="770.0" y1="1064" x2="770.0" y2="1069" stroke="#68756e"/>
+<text class="small" x="770.0" y="1085" text-anchor="middle">1.63</text>
+<line x1="910.0" y1="1064" x2="910.0" y2="1069" stroke="#68756e"/>
+<text class="small" x="910.0" y="1085" text-anchor="middle">2.44</text>
+<line x1="1050.0" y1="1064" x2="1050.0" y2="1069" stroke="#68756e"/>
+<text class="small" x="1050.0" y="1085" text-anchor="middle">3.24</text>
+<text class="small muted" x="700.0" y="1108" text-anchor="middle">ln(处理/对照)；小于 0 表示处理组较低，大于 0 表示处理组较高</text>
+</svg>

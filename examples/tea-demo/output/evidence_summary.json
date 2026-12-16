@@ -1,0 +1,31 @@
+{
+  "records": 1,
+  "unique_sources": 1,
+  "by_source_status": {
+    "verified_full_text": 1
+  },
+  "by_direction": {
+    "mixed": 1
+  },
+  "by_study_type": {
+    "open_dataset": 1
+  },
+  "by_comparison_basis": {
+    "unclear": 1
+  },
+  "by_review_status": {
+    "checked": 1
+  },
+  "outcome_counts": {
+    "Tea quality": 1,
+    "Tea yield": 1,
+    "Soil fertility": 1
+  },
+  "validation": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+      "第 2 行 (E001): 比较基准未编码清楚，不能直接归入等氮/等碳综合"
+    ]
+  }
+}
