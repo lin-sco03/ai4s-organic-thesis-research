@@ -15,7 +15,7 @@
 - Qiao C., Xu B., Liu Y., Yan R. (2020), Zenodo v1，DOI: https://doi.org/10.5281/zenodo.4019950。
 - 使用 `Table A2 Database.xlsx` / `Sheet1`，许可为 CC BY 4.0，原文件 MD5 为 `f15ad645c8bda4da3d6fe28e0f2ca274`。
 - 原表保留 `category`、`response index` 和 `ln_RR`；派生 CSV 只增加稳定 ID 和结果域分组，不改变原始对数响应比。
-- 分析代码：`organic-thesis-research/scripts/response_landscape.py`；证据台账校验：`evidence_matrix.py`。
+- 分析代码：`skills/organic-thesis-research/scripts/response_landscape.py`；证据台账校验：`evidence_matrix.py`；页面数据发布：`build_pages_data.py`；交付验收：`check_deliverable.py`。
 
 原始表共有 656 条响应观测和 26 个文献标签。`ln_RR = ln(处理/对照)`；`exp(中位 ln_RR)-1` 可换算为中位响应比相对对照的变化。全部计算结果只描述样本分布。
 
@@ -26,6 +26,7 @@
 3. 将 17 个指标编码为三个结果域：产量（3 个指标）、土壤肥力（6 个指标）、品质（8 个指标）。
 4. 按肥料类别与结果域计算观测数、lnRR 中位数、四分位距和正响应比例。
 5. 生成响应景观图，并在图中直接标注“描述性结果，不计算合并效应、标准误或置信区间”。
+6. 将汇总 JSON 转为网页交互数据；在线页面可按结果域、肥料类别和排序方式筛选，并在选点后显示 n、中位数、四分位距与正响应比例。
 
 ## 主要结果
 

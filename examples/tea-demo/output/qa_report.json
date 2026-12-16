@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "error_count": 0,
+  "warning_count": 0,
+  "checks": [
+    {
+      "name": "required_files",
+      "status": "pass",
+      "detail": "全部必需文件存在"
+    },
+    {
+      "name": "skill_frontmatter",
+      "status": "pass",
+      "detail": "名称与触发描述有效"
+    },
+    {
+      "name": "skill_contract",
+      "status": "pass",
+      "detail": "输入、执行、输出与验收契约齐全"
+    },
+    {
+      "name": "observation_count",
+      "status": "pass",
+      "detail": "CSV 唯一观测=656; overall.n=656; groups n 合计=656"
+    },
+    {
+      "name": "source_count",
+      "status": "pass",
+      "detail": "CSV 来源=26; summary.unique_sources=26"
+    },
+    {
+      "name": "analysis_boundary",
+      "status": "pass",
+      "detail": "明确标记为 descriptive_only 并带不确定性限制"
+    },
+    {
+      "name": "pages_data_sync",
+      "status": "pass",
+      "detail": "response-data.js 与分析 JSON 一致"
+    },
+    {
+      "name": "interactive_controls",
+      "status": "pass",
+      "detail": "交互筛选、图表和表格节点齐全"
+    },
+    {
+      "name": "page_assets",
+      "status": "pass",
+      "detail": "页面引用本地交互数据与渲染脚本"
+    },
+    {
+      "name": "no_page_placeholders",
+      "status": "pass",
+      "detail": "未发现占位文本"
+    },
+    {
+      "name": "svg_valid",
+      "status": "pass",
+      "detail": "响应景观 SVG 可解析且含 viewBox"
+    },
+    {
+      "name": "invocation_trace",
+      "status": "pass",
+      "detail": "调用记录覆盖输入到质量检查"
+    }
+  ]
+}

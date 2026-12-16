@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="面向有机肥、植物与土壤方向毕业论文的可追溯研究 skill，以及基于公开茶园数据的完整演示。">
   <title>有机肥—植物—土壤论文研究助手</title>
-  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="stylesheet" href="./assets/style.css?v=2">
 </head>
 <body>
   <header class="hero">
@@ -67,6 +67,20 @@
         <article class="step"><h3>定量准入</h3><p>先核查可比性、方差、研究内相关与统计单元，再决定描述或定量整合。</p></article>
         <article class="step"><h3>论文与答辩</h3><p>生成主张—证据—机制—边界—缺口矩阵、章节、图表和追问清单。</p></article>
       </div>
+      <div class="trace-links" aria-label="可核查的项目产物">
+        <a class="trace-link" href="https://github.com/lin-sco03/ai4s-organic-thesis-research/blob/main/skills/organic-thesis-research/SKILL.md">
+          <strong>工作流定义</strong><span>skills/…/SKILL.md：输入、执行、输出与验收契约</span>
+        </a>
+        <a class="trace-link" href="https://github.com/lin-sco03/ai4s-organic-thesis-research/blob/main/examples/tea-demo/invocation-log.md">
+          <strong>真实调用记录</strong><span>请求、门控决策、实际命令、产物与质量检查</span>
+        </a>
+        <a class="trace-link" href="https://github.com/lin-sco03/ai4s-organic-thesis-research/tree/main/examples/tea-demo">
+          <strong>数据与复现代码</strong><span>分析计划、输入 CSV、脚本、JSON、SVG 与报告</span>
+        </a>
+        <a class="trace-link" href="https://github.com/lin-sco03/ai4s-organic-thesis-research/blob/main/SUBMISSION.md">
+          <strong>提交说明</strong><span>可直接填写 Issue 的仓库信息与项目说明</span>
+        </a>
+      </div>
     </section>
 
     <section class="section" id="demo">
@@ -83,10 +97,50 @@
         <div class="metric"><strong>76.1%</strong><span>正响应观测占比</span></div>
         <div class="metric"><strong>+9.8%</strong><span>中位响应比相对对照的变化</span></div>
       </div>
-      <figure class="figure">
-        <img src="./assets/response_landscape.svg" alt="茶园有机肥响应景观图，展示不同结果指标在 IOF 与 FOF 两个类别下的中位数和四分位距">
-        <figcaption>图中点和棒分别为中位数与四分位距。结果来自公开数据，属于描述性汇总；未计算合并效应、标准误或置信区间。</figcaption>
-      </figure>
+      <div class="explorer" id="response-explorer">
+        <div class="explorer-heading">
+          <h3>交互查看：按结果域与肥料类别筛选</h3>
+          <p>点表示 lnRR 中位数，横线表示四分位距；悬停、键盘聚焦或点击标记可查看精确值。</p>
+        </div>
+        <div class="explorer-controls">
+          <label for="group-filter">结果域
+            <select id="group-filter"></select>
+          </label>
+          <label for="amendment-filter">肥料类别
+            <select id="amendment-filter"></select>
+          </label>
+          <label for="sort-order">排序
+            <select id="sort-order">
+              <option value="original">原始指标顺序</option>
+              <option value="median-desc">中位数从高到低</option>
+              <option value="median-asc">中位数从低到高</option>
+              <option value="n-desc">观测数从多到少</option>
+            </select>
+          </label>
+          <button class="reset-button" id="reset-explorer" type="button">重置筛选</button>
+        </div>
+        <p class="explorer-summary" id="explorer-summary" aria-live="polite">正在读取分析结果…</p>
+        <div class="interactive-chart" id="interactive-chart"></div>
+        <div class="detail-grid" id="chart-detail" aria-live="polite"></div>
+        <div class="table-wrap">
+          <table id="explorer-table">
+            <caption id="explorer-table-caption">当前筛选结果</caption>
+            <thead>
+              <tr><th>结果域</th><th>指标</th><th>类别</th><th>n</th><th>lnRR 中位数</th><th>Q1–Q3</th><th>正响应</th></tr>
+            </thead>
+            <tbody id="explorer-table-body"></tbody>
+          </table>
+        </div>
+        <p class="method-note"><strong>分析边界：</strong>这张图按原始观测描述分布。数据没有抽样方差与独立试验点标识，因此不计算合并效应、标准误或置信区间。FOF 用菱形、IOF 用圆形，颜色不是唯一识别方式。</p>
+        <details class="static-details">
+          <summary>查看可引用的静态 SVG 版本</summary>
+          <figure class="figure">
+            <img src="./assets/response_landscape.svg" alt="茶园有机肥响应景观图，展示不同结果指标在 IOF 与 FOF 两个类别下的中位数和四分位距">
+            <figcaption>静态图与交互视图读取同一份分析 JSON；两者使用相同的描述性统计口径。</figcaption>
+          </figure>
+        </details>
+      </div>
+      <noscript><p class="callout">交互视图需要 JavaScript；可打开项目中的 <code>response_landscape.svg</code> 查看静态图。</p></noscript>
     </section>
 
     <section class="section" id="results">
@@ -144,11 +198,11 @@
         <div class="section-no">06</div>
         <div>
           <h2>下载与使用</h2>
-          <p>将仓库中内层 <code>organic-thesis-research</code> 目录复制到 Codex skills 目录，即可用 <code>$organic-thesis-research</code> 调用。</p>
+          <p>将仓库中 <code>skills/organic-thesis-research</code> 目录复制到 Codex skills 目录，即可用 <code>$organic-thesis-research</code> 调用。</p>
         </div>
       </div>
       <pre><code>Copy-Item -Recurse -Force `
-  .\organic-thesis-research `
+  .\skills\organic-thesis-research `
   "$env:USERPROFILE\.codex\skills\organic-thesis-research"
 
 使用 $organic-thesis-research，把我的有机肥—土壤—作物选题
@@ -163,5 +217,7 @@
   <footer>
     <div class="wrap">有机肥—植物—土壤论文研究助手 · 代码 MIT · 演示数据 CC BY 4.0 · 生成日期 2026-12-16</div>
   </footer>
+  <script src="./assets/response-data.js?v=2"></script>
+  <script src="./assets/explorer.js?v=2"></script>
 </body>
 </html>
